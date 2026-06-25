@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cẩm nang Deep Learn — Tim Vũ</title>
+<title>Cẩm nang Deep Work</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap&subset=vietnamese,latin,latin-ext" rel="stylesheet">
@@ -271,7 +271,7 @@ footer .copy{margin-top:30px;font-family:var(--f-mono);font-size:11.5px;color:#5
   .stack-svg{animation:none!important}
 }
 
-/* ============ COVER REDESIGN — Deep Learn 3-tier stack ============ */
+/* ============ COVER REDESIGN — Deep Work 3-tier stack ============ */
 .hero:has(.hero-grid){padding-top:clamp(62px,8vh,82px);padding-bottom:clamp(30px,5vh,52px)}
 .hero-grid{display:grid;gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(18px,3.4vw,34px);
   grid-template-columns:1.04fr .96fr;grid-template-areas:"head figure" "list figure";}
@@ -307,10 +307,42 @@ footer .copy{margin-top:30px;font-family:var(--f-mono);font-size:11.5px;color:#5
   transition:.25s;font-family:var(--f-mono);font-size:17px}
 .layer:hover .lgo,.layer:focus-visible .lgo{opacity:1;transform:none}
 
+/* intro F -> A -> S */
+.intro{margin-top:8px}
+.intro-lead{font-size:clamp(15px,1.7vw,19px);color:var(--hero-muted);line-height:1.5}
+.intro-lead b{color:#fff;font-weight:700}
+.fas-flow{display:flex;align-items:center;gap:clamp(8px,1.2vw,14px);margin:16px 0 14px}
+.fas-step{width:clamp(48px,4.6vw,62px);height:clamp(48px,4.6vw,62px);border-radius:15px;
+  display:grid;place-items:center;font-family:var(--f-display);font-weight:800;
+  font-size:clamp(23px,2.5vw,31px);color:#06121a;box-shadow:0 10px 24px rgba(0,0,0,.42);position:relative}
+.fas-step[data-k=focus]{background:var(--focus)}
+.fas-step[data-k=assoc]{background:var(--assoc);color:#fff}
+.fas-step[data-k=system]{background:var(--system);color:#180c04}
+.fas-sep{font-family:var(--f-mono);font-size:clamp(18px,2vw,24px);color:var(--hero-muted)}
+.intro-note{font-size:clamp(14px,1.5vw,16px);color:var(--hero-muted);line-height:1.55;max-width:500px}
+.intro-note b{color:#dfe4ee;font-weight:600}
+
 @media(max-width:860px){
   .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "figure" "list";gap:8px}
   .hero-figure{max-width:420px;margin:8px auto 2px;width:100%}
   .stack-svg{max-height:none}
+}
+
+/* ============ FOOTER — khớp phong cách bìa đầu ============ */
+.foot-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+footer .fmark{font-size:clamp(28px,4.4vw,46px)}
+.foot-tag{margin-top:12px;font-size:clamp(14px,1.5vw,16px);color:var(--hero-muted);max-width:540px;line-height:1.55}
+.fas-flow.fas-sm{margin:16px 0 0;gap:10px}
+.fas-flow.fas-sm .fas-step{width:40px;height:40px;border-radius:11px;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.fas-flow.fas-sm .fas-sep{font-size:18px}
+footer .frow{margin-top:4px}
+footer .recap{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px;padding-top:34px;border-top:1px solid var(--hero-line)}
+footer .recap div{--c:var(--focus);border:1px solid var(--hero-line);border-left:3px solid var(--c);border-radius:12px;padding:15px 16px;background:rgba(255,255,255,.02)}
+footer .recap [data-k=focus]{--c:var(--focus)} footer .recap [data-k=assoc]{--c:var(--assoc)} footer .recap [data-k=system]{--c:var(--system)}
+footer .recap b{margin-bottom:6px}
+@media(max-width:680px){
+  .foot-top{flex-direction:column;align-items:flex-start;gap:14px}
+  footer .recap{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -327,69 +359,86 @@ footer .copy{margin-top:30px;font-family:var(--f-mono);font-size:11.5px;color:#5
   </div>
 </nav>
 
-<!-- COVER (Deep Learn — 3-tier stack) -->
+<!-- COVER (Deep Work — 3-tier stack) -->
 <header class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-grid">
 
       <div class="hero-head">
-        <div class="eyebrow">Phương pháp học · Tim Vũ · timvu.vn</div>
-        <h1>Cẩm nang<br><span class="g">Deep Learn</span></h1>
-        <p class="lede">Công thức học nhanh 3X gói trong bốn chữ <b>F·A·S·T</b>: tập trung đúng chỗ, liên kết để hiểu &amp; nhớ, rồi hệ thống hoá để luyện tập đều đặn.</p>
+        <h1>Cẩm nang<br><span class="g">Deep Work</span></h1>
+        <div class="intro">
+          <div class="fas-flow" role="img" aria-label="F đến A đến S">
+            <span class="fas-step" data-k="focus">F</span>
+            <span class="fas-sep" aria-hidden="true">→</span>
+            <span class="fas-step" data-k="assoc">A</span>
+            <span class="fas-sep" aria-hidden="true">→</span>
+            <span class="fas-step" data-k="system">S</span>
+          </div>
+          <p class="intro-note">Đi từ điểm <b>F</b>, lên điểm <b>A</b>, rồi bứt phá tới điểm <b>S</b> đặc biệt.</p>
+        </div>
       </div>
 
       <figure class="hero-figure">
-        <svg viewBox="-182.4 -198.0 382.8 316.0" xmlns="http://www.w3.org/2000/svg" class="stack-svg" role="img" aria-label="So do ba tang Deep Learn: Focus la nen, Associate gom Remember va Understand, Systematize gom Apply Analyze Evaluate">
+        <svg viewBox="-207.0 -207.0 439.0 336.0" xmlns="http://www.w3.org/2000/svg" class="stack-svg" role="img" aria-label="Thap ba tang Deep Work: Focus o nen; Remember va Understand o tang giua; Apply, Analyze, Evaluate o tang tren">
 <defs>
- <radialGradient id="dlglow" cx="42%" cy="58%" r="65%">
-  <stop offset="0%" stop-color="#1c2433" stop-opacity=".9"/>
-  <stop offset="55%" stop-color="#0e131c" stop-opacity=".32"/>
+ <radialGradient id="dlglow" cx="46%" cy="56%" r="62%">
+  <stop offset="0%" stop-color="#1e2737" stop-opacity=".95"/>
+  <stop offset="55%" stop-color="#0e131c" stop-opacity=".34"/>
   <stop offset="100%" stop-color="#0C0F15" stop-opacity="0"/>
  </radialGradient>
  <linearGradient id="dlfloor" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#0FA39B" stop-opacity=".14"/>
+  <stop offset="0%" stop-color="#0FA39B" stop-opacity=".16"/>
   <stop offset="100%" stop-color="#0FA39B" stop-opacity="0"/>
  </linearGradient></defs>
-<rect x="-182.4" y="-198.0" width="382.8" height="316.0" fill="url(#dlglow)"/>
-<polygon points="-180.13,0.00 0.00,104.00 180.13,0.00 0.00,-104.00" fill="url(#dlfloor)" opacity="0.85"/>
-<polygon points="-152.42,-12.00 0.00,76.00 0.00,88.00 -152.42,0.00" fill="#085b56" stroke="#064441" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="152.42,-12.00 0.00,76.00 0.00,88.00 152.42,0.00" fill="#0b7872" stroke="#064441" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-100.00 152.42,-12.00 0.00,76.00 -152.42,-12.00" fill="#30afa9" stroke="#5bc0bb" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-20.78,43.00 0.00,55.00 0.00,64.00 -20.78,52.00" fill="#15605c" stroke="#104845" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="20.78,43.00 0.00,55.00 0.00,64.00 20.78,52.00" fill="#1c7f7a" stroke="#104845" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,31.00 20.78,43.00 0.00,55.00 -20.78,43.00" fill="#45b7b1" stroke="#6cc6c1" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-12.12,17.00 0.00,24.00 0.00,33.00 -12.12,26.00" fill="#306a67" stroke="#244f4d" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="12.12,17.00 0.00,24.00 0.00,33.00 12.12,26.00" fill="#408c88" stroke="#244f4d" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,10.00 12.12,17.00 0.00,24.00 -12.12,17.00" fill="#6ec7c2" stroke="#8cd2cf" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-100.46,-46.00 0.00,12.00 0.00,30.00 -100.46,-28.00" fill="#442d7e" stroke="#33225e" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="100.46,-46.00 0.00,12.00 0.00,30.00 100.46,-28.00" fill="#5a3ca6" stroke="#33225e" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-104.00 100.46,-46.00 0.00,12.00 -100.46,-46.00" fill="#8c6ae5" stroke="#a489ea" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="20.78,-31.00 38.11,-21.00 38.11,-12.00 20.78,-22.00" fill="#503d80" stroke="#3c2d60" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="55.43,-31.00 38.11,-21.00 38.11,-12.00 55.43,-22.00" fill="#6950a9" stroke="#3c2d60" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="38.11,-41.00 55.43,-31.00 38.11,-21.00 20.78,-31.00" fill="#9e81e8" stroke="#b29bed" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-55.43,-31.00 -38.11,-21.00 -38.11,-12.00 -55.43,-22.00" fill="#5e5083" stroke="#463c62" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="-20.78,-31.00 -38.11,-21.00 -38.11,-12.00 -20.78,-22.00" fill="#7d6aad" stroke="#463c62" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="-38.11,-41.00 -20.78,-31.00 -38.11,-21.00 -55.43,-31.00" fill="#b59fed" stroke="#c4b3f1" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-58.89,-80.00 0.00,-46.00 0.00,-28.00 -58.89,-62.00" fill="#7d441f" stroke="#5e3317" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="58.89,-80.00 0.00,-46.00 0.00,-28.00 58.89,-62.00" fill="#a55b2a" stroke="#5e3317" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-114.00 58.89,-80.00 0.00,-46.00 -58.89,-80.00" fill="#e48d54" stroke="#e9a578" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-12.99,-109.00 0.00,-101.50 0.00,-92.50 -12.99,-100.00" fill="#7f4c2a" stroke="#5f391f" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="12.99,-109.00 0.00,-101.50 0.00,-92.50 12.99,-100.00" fill="#a76438" stroke="#5f391f" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-116.50 12.99,-109.00 0.00,-101.50 -12.99,-109.00" fill="#e69865" stroke="#ebae85" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-12.99,-87.00 0.00,-79.50 0.00,-70.50 -12.99,-78.00" fill="#825a40" stroke="#614430" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="12.99,-87.00 0.00,-79.50 0.00,-70.50 12.99,-78.00" fill="#ac7755" stroke="#614430" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-94.50 12.99,-87.00 0.00,-79.50 -12.99,-87.00" fill="#ecaf87" stroke="#f0bfa0" stroke-width="1.2" stroke-linejoin="round"/>
-<polygon points="-12.99,-67.00 0.00,-59.50 0.00,-50.50 -12.99,-58.00" fill="#856957" stroke="#644f41" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="12.99,-67.00 0.00,-59.50 0.00,-50.50 12.99,-58.00" fill="#b08b73" stroke="#644f41" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="0.00,-74.50 12.99,-67.00 0.00,-59.50 -12.99,-67.00" fill="#f1c6a9" stroke="#f4d2bb" stroke-width="1.2" stroke-linejoin="round"/>
-<circle cx="58.9" cy="-80.0" r="12.5" fill="#E07B39" stroke="#0C0F15" stroke-width="2"/><text x="58.9" y="-76.0" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#0C0F15">3</text>
-<circle cx="100.5" cy="-46.0" r="12.5" fill="#7A52E1" stroke="#0C0F15" stroke-width="2"/><text x="100.5" y="-42.0" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#0C0F15">2</text>
-<circle cx="152.4" cy="-12.0" r="12.5" fill="#0FA39B" stroke="#0C0F15" stroke-width="2"/><text x="152.4" y="-8.0" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#0C0F15">1</text>
+<rect x="-207.0" y="-207.0" width="439.0" height="336.0" fill="url(#dlglow)"/>
+<polygon points="-187.06,0.00 0.00,108.00 187.06,0.00 0.00,-108.00" fill="url(#dlfloor)" opacity="0.85"/>
+<polygon points="-159.35,-12.00 0.00,80.00 0.00,92.00 -159.35,0.00" fill="#085853" stroke="#06413e" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="159.35,-12.00 0.00,80.00 0.00,92.00 159.35,0.00" fill="#0a756f" stroke="#06413e" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,-104.00 159.35,-12.00 0.00,80.00 -159.35,-12.00" fill="#30afa9" stroke="#60c2bd" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="52.6" y1="-73.6" x2="-106.8" y2="18.4" stroke="#6fc7c3" stroke-width="0.8" opacity="0.18"/>
+<line x1="106.8" y1="-42.4" x2="-52.6" y2="49.6" stroke="#6fc7c3" stroke-width="0.8" opacity="0.18"/>
+<polygon points="-21.65,43.00 0.00,55.50 0.00,66.50 -21.65,54.00" fill="#085853" stroke="#06413e" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="21.65,43.00 0.00,55.50 0.00,66.50 21.65,54.00" fill="#0a756f" stroke="#06413e" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,30.50 21.65,43.00 0.00,55.50 -21.65,43.00" fill="#73c9c5" stroke="#60c2bd" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-9.96,40.50 0.00,46.25 0.00,48.75 -9.96,43.00" fill="#4f7371" stroke="#3a5554" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="9.96,40.50 0.00,46.25 0.00,48.75 9.96,43.00" fill="#699997" stroke="#3a5554" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,34.75 9.96,40.50 0.00,46.25 -9.96,40.50" fill="#ceecea" stroke="#b7e3e1" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-103.92,-46.00 0.00,14.00 0.00,32.00 -103.92,-28.00" fill="#412c79" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="103.92,-46.00 0.00,14.00 0.00,32.00 103.92,-28.00" fill="#573ba2" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,-106.00 103.92,-46.00 0.00,14.00 -103.92,-46.00" fill="#8c6ae5" stroke="#a78ceb" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-60.62,-39.00 -45.03,-30.00 -45.03,-21.00 -60.62,-30.00" fill="#412c79" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="-29.44,-39.00 -45.03,-30.00 -45.03,-21.00 -29.44,-30.00" fill="#573ba2" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="-45.03,-48.00 -29.44,-39.00 -45.03,-30.00 -60.62,-39.00" fill="#b19aed" stroke="#a78ceb" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="29.44,-39.00 45.03,-30.00 45.03,-21.00 29.44,-30.00" fill="#412c79" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="60.62,-39.00 45.03,-30.00 45.03,-21.00 60.62,-30.00" fill="#573ba2" stroke="#30205a" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="45.03,-48.00 60.62,-39.00 45.03,-30.00 29.44,-39.00" fill="#b19aed" stroke="#a78ceb" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-58.89,-80.00 0.00,-46.00 0.00,-28.00 -58.89,-62.00" fill="#78421e" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="58.89,-80.00 0.00,-46.00 0.00,-28.00 58.89,-62.00" fill="#a15829" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,-114.00 58.89,-80.00 0.00,-46.00 -58.89,-80.00" fill="#e48d54" stroke="#eaa77c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-50.23,-85.00 -34.64,-76.00 -34.64,-67.00 -50.23,-76.00" fill="#78421e" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="-19.05,-85.00 -34.64,-76.00 -34.64,-67.00 -19.05,-76.00" fill="#a15829" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="-34.64,-94.00 -19.05,-85.00 -34.64,-76.00 -50.23,-85.00" fill="#edb28c" stroke="#eaa77c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="-15.59,-85.00 0.00,-76.00 0.00,-67.00 -15.59,-76.00" fill="#78421e" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="15.59,-85.00 0.00,-76.00 0.00,-67.00 15.59,-76.00" fill="#a15829" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="0.00,-94.00 15.59,-85.00 0.00,-76.00 -15.59,-85.00" fill="#edb28c" stroke="#eaa77c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="19.05,-85.00 34.64,-76.00 34.64,-67.00 19.05,-76.00" fill="#78421e" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="50.23,-85.00 34.64,-76.00 34.64,-67.00 50.23,-76.00" fill="#a15829" stroke="#593116" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="34.64,-94.00 50.23,-85.00 34.64,-76.00 19.05,-85.00" fill="#edb28c" stroke="#eaa77c" stroke-width="1.2" stroke-linejoin="round"/>
+
+<circle cx="58.9" cy="-80.0" r="11" fill="#E07B39" stroke="#0C0F15" stroke-width="2"/><text x="58.9" y="-76.4" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700" fill="#0C0F15">3</text>
+<circle cx="103.9" cy="-46.0" r="11" fill="#7A52E1" stroke="#0C0F15" stroke-width="2"/><text x="103.9" y="-42.4" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700" fill="#0C0F15">2</text>
+<circle cx="159.3" cy="-12.0" r="11" fill="#0FA39B" stroke="#0C0F15" stroke-width="2"/><text x="159.3" y="-8.4" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="700" fill="#0C0F15">1</text>
+<line x1="-34.6" y1="-85.0" x2="-118.0" y2="-139.0" stroke="#E07B39" stroke-width="1.3" opacity="0.65"/><circle cx="-34.6" cy="-85.0" r="2.6" fill="#E07B39"/><rect x="-144.5" y="-161.0" width="53.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#E07B39" stroke-width="1.3"/><text x="-118.0" y="-146.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Apply</text>
+<line x1="0.0" y1="-85.0" x2="24.0" y2="-165.0" stroke="#E07B39" stroke-width="1.3" opacity="0.65"/><circle cx="0.0" cy="-85.0" r="2.6" fill="#E07B39"/><rect x="-9.5" y="-187.0" width="67.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#E07B39" stroke-width="1.3"/><text x="24.0" y="-172.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Analyze</text>
+<line x1="34.6" y1="-85.0" x2="150.0" y2="-139.0" stroke="#E07B39" stroke-width="1.3" opacity="0.65"/><circle cx="34.6" cy="-85.0" r="2.6" fill="#E07B39"/><rect x="113.0" y="-161.0" width="74.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#E07B39" stroke-width="1.3"/><text x="150.0" y="-146.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Evaluate</text>
+<line x1="-45.0" y1="-39.0" x2="-150.0" y2="-41.0" stroke="#7A52E1" stroke-width="1.3" opacity="0.65"/><circle cx="-45.0" cy="-39.0" r="2.6" fill="#7A52E1"/><rect x="-187.0" y="-41.0" width="74.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#7A52E1" stroke-width="1.3"/><text x="-150.0" y="-26.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Remember</text>
+<line x1="45.0" y1="-39.0" x2="168.0" y2="-47.0" stroke="#7A52E1" stroke-width="1.3" opacity="0.65"/><circle cx="45.0" cy="-39.0" r="2.6" fill="#7A52E1"/><rect x="124.0" y="-69.0" width="88.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#7A52E1" stroke-width="1.3"/><text x="168.0" y="-54.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Understand</text>
+<line x1="0.0" y1="43.0" x2="0.0" y2="87.0" stroke="#0FA39B" stroke-width="1.3" opacity="0.65"/><circle cx="0.0" cy="43.0" r="2.6" fill="#0FA39B"/><rect x="-26.5" y="87.0" width="53.0" height="22" rx="7" fill="#0C0F15" fill-opacity="0.85" stroke="#0FA39B" stroke-width="1.3"/><text x="0.0" y="102.0" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Focus</text>
 </svg>
         <figcaption>Mỗi tầng là nền móng cho tầng kế trên — đọc từ dưới lên.</figcaption>
       </figure>
 
-      <div class="layers" role="group" aria-label="Ba tầng của Deep Learn">
+      <div class="layers" role="group" aria-label="Ba tầng của Deep Work">
         <a class="layer" data-k="focus" href="#focus">
           <span class="lnum">1</span>
           <span class="lbody">
@@ -890,18 +939,28 @@ footer .copy{margin-top:30px;font-family:var(--f-mono);font-size:11.5px;color:#5
 
 <footer id="footer">
   <div class="foot-inner">
-    <div class="eyebrow" style="color:var(--hero-muted)">T — Tim Vũ</div>
-    <div class="fmark">Học nhanh <span class="g">3X</span> với F·A·S·T</div>
-    <div class="frow">
-      <a href="https://timvu.vn" target="_blank" rel="noopener">timvu.vn ↗</a>
-      <a href="#top">↑ Về đầu trang</a>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="fmark">Cẩm nang <span class="g">Deep Work</span></div>
+        <p class="foot-tag">Cẩm nang Deep Work của QuangLee — đi từ điểm F, lên điểm A, rồi bứt phá tới điểm S đặc biệt.</p>
+        <div class="fas-flow fas-sm" role="img" aria-label="F đến A đến S">
+          <span class="fas-step" data-k="focus">F</span>
+          <span class="fas-sep" aria-hidden="true">→</span>
+          <span class="fas-step" data-k="assoc">A</span>
+          <span class="fas-sep" aria-hidden="true">→</span>
+          <span class="fas-step" data-k="system">S</span>
+        </div>
+      </div>
+      <div class="frow">
+        <a href="#top">↑ Về đầu trang</a>
+      </div>
     </div>
     <div class="recap">
       <div data-k="focus"><b>Focus</b>Chọn đúng thứ cần học — hiệu quả trước hiệu suất.</div>
       <div data-k="assoc"><b>Associate</b>Nén, liên kết và gắn cảm xúc để hiểu sâu, nhớ lâu.</div>
       <div data-k="system"><b>Systematize</b>Hệ thống hoá để luyện tập bền bỉ và có phản hồi.</div>
     </div>
-    <div class="copy">© Cẩm nang Deep Learn · Tim Vũ</div>
+    <div class="copy">© Cẩm nang Deep Work</div>
   </div>
 </footer>
 
